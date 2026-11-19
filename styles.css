@@ -1,4 +1,20 @@
 @font-face {
+  font-family: "EB Garamond";
+  src: url("fonts/EBGaramond-VariableFont_wght.woff2") format("woff2"),
+       url("fonts/EBGaramond-VariableFont_wght.ttf") format("truetype");
+  font-weight: 400 800;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "EB Garamond";
+  src: url("fonts/EBGaramond-Italic-VariableFont_wght.woff2") format("woff2"),
+       url("fonts/EBGaramond-Italic-VariableFont_wght.ttf") format("truetype");
+  font-weight: 400 800;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
   font-family: "Routed Gothic";
   src: url("fonts/routed-gothic.woff2") format("woff2"),
        url("fonts/routed-gothic.ttf") format("truetype");
@@ -25,7 +41,8 @@
   /* Darkened from the original green so text stays readable (WCAG AA) on every band */
   --green: #0b5a22;
   --measure: 760px;
-  --font: "Routed Gothic", sans-serif;
+  --font: "EB Garamond", Garamond, Georgia, serif;
+  /* --font: "Routed Gothic", sans-serif; */
   /* 19.8px on phones (1.1× the previous 18px) → 24px on desktop */
   --text: clamp(1.2375rem, 0.95rem + 0.75vw, 1.5rem);
   /* Leading: the single source for line height and all vertical spacing.
